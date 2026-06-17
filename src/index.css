@@ -1,0 +1,291 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #FFFFFF; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+
+.mobile-container {
+  width: 375px;
+  height: 812px;
+  background: #F7F8F9; 
+  position: relative;
+  box-shadow: 0px 4px 24px rgba(0, 0, 0, 0.08);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #EAEAEA;
+}
+
+.mobile-container::-webkit-scrollbar {
+  width: 0px;
+}
+
+
+.landing-page {
+  padding: 24px;
+  height: 100%;
+  position: relative;
+  background: #F7F8F9;
+}
+
+.landing-content {
+  position: absolute;
+  bottom: 40px;
+  left: 24px;
+  right: 24px;
+}
+
+.login-page, .signup-page {
+  padding: 40px 24px 24px 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+
+h1 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1D2226;
+  margin-bottom: 12px;
+  line-height: 34px;
+}
+
+p.subtitle {
+  color: #7D7D7D;
+  font-size: 14px;
+  line-height: 22px;
+  margin-bottom: 28px;
+}
+
+
+.input-box {
+  margin-bottom: 24px;
+  position: relative;
+  width: 100%;
+}
+
+
+.input-box label {
+  position: absolute;
+  top: -8px;
+  left: 12px;
+  background: #F7F8F9; 
+  padding: 0 6px;
+  font-size: 12px;
+  color: #6C25FF; 
+  font-weight: 500;
+}
+
+.input-box input {
+  width: 100%;
+  height: 48px;
+  border: 1px solid #CBCBCB;
+  border-radius: 6px;
+  padding: 0 16px;
+  outline: none;
+  font-size: 14px;
+  color: #1D2226;
+  background: transparent;
+}
+
+.input-box input::placeholder {
+  color: #1D2226; 
+  opacity: 0.8;
+}
+
+.required {
+  color: #FF4D4D;
+  margin-left: 2px;
+}
+
+
+.agency-box {
+  margin-top: 4px;
+  margin-bottom: 24px;
+}
+
+.agency-box p {
+  font-size: 14px;
+  color: #1D2226;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.radio-group {
+  display: flex;
+  gap: 24px;
+}
+
+.radio-label {
+  display: inline-flex;
+  align-items: center;
+  font-size: 14px;
+  color: #1D2226;
+  cursor: pointer;
+}
+
+.radio-label input {
+  margin-right: 8px;
+  accent-color: #6C25FF;
+  width: 18px;
+  height: 18px;
+}
+
+
+.btn {
+  width: 100%;
+  height: 48px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.primary-btn {
+  background: #6C25FF;
+  color: #FFFFFF;
+}
+
+.secondary-btn {
+  background: #cebafb;
+  color: #1D2226;
+  margin-top: 14px;
+}
+
+
+.login-btn {
+  background: #CBCBCB;
+  color: #FFFFFF;
+  margin-top: 12px;
+}
+
+.signup-btn {
+  margin-top: 12px;
+}
+
+
+.profile-page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #F7F8F9;
+}
+
+.profile-header {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  background: #FFFFFF; 
+  border-bottom: 1px solid #EAEAEA;
+  flex-shrink: 0;
+}
+
+.profile-header h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1D2226;
+}
+
+.profile-content {
+  padding: 24px 24px 12px 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-info {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.profile-image-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.profile-image {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.camera-badge {
+  position: absolute;
+  right: -2px;
+  bottom: 2px;
+  width: 24px;
+  height: 24px;
+  background: #6C25FF;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  padding: 5px; 
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.camera-badge svg {
+  width: 100%;
+  height: 100%;
+}
+
+.profile-details {
+  margin-left: 18px;
+}
+
+.profile-details h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1D2226;
+  margin-bottom: 2px;
+}
+
+.profile-details p {
+  font-size: 14px;
+  color: #7D7D7D;
+}
+
+.profile-description {
+  font-size: 14px;
+  line-height: 22px;
+  color: #1D2226;
+}
+
+.full-dashed-line {
+  border-top: 1px dashed #CBCBCB;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  height: 1px;
+  
+}
+
+.profile-spacer {
+  flex-grow: 1;
+  background: #F7F8F9;
+}
+
+.profile-footer-wrapper {
+  width: 100%;
+  background: #F7F8F9;
+  padding-bottom: 24px; 
+}
